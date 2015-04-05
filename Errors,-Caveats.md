@@ -24,6 +24,10 @@ Added django.setup() after ALLOWED_HOSTS[] in setttings.py
     from django import setup
     setup()
 
+* AUTH_USER_MODEL refers to model 'auth.User' that has not been installed
+
+Got this after fixing 3 and on runserver
+
 
  
 
