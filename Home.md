@@ -11,17 +11,9 @@ To settings.py, add:
 
 after SECRET_KEY = ...
 
+**2 Who is the super user? 
 
-**2 Error: App 'orcafin.blog' could not be found. Is it in INSTALLED_APPS?**
-
-Solution:
-Just tried:
-
-    python manage.py makemigrations ./blog 
-
-**3 Error: CommandError: App 'blog' does not have migrations (you cannot selectively sync unmigrated apps)**
-
-
+Check gmail.
 
 
 
