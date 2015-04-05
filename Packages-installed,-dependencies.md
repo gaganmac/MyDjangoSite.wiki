@@ -4,4 +4,6 @@
 
 3 https://pypi.python.org/pypi/Mezzanine/ 
 
+4 http://wagtail.readthedocs.org/en/v0.8.6/getting_started/installation.html#a-basic-wagtail-installation 
+
 
