@@ -15,7 +15,7 @@ after SECRET_KEY = ...
 
 Check gmail.
 
-**3 Adding Zinnia ** 
+**3 Adding Zinnia**
 
 * django.core.exceptions.AppRegistryNotReady: Models aren't loaded yet.
 
