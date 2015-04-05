@@ -19,6 +19,13 @@ Check gmail.
 
 * django.core.exceptions.AppRegistryNotReady: Models aren't loaded yet.
 
+Added django.setup() after ALLOWED_HOSTS[] in setttings.py
+
+    from django import setup
+    setup()
+
+
+ 
 
 
 
